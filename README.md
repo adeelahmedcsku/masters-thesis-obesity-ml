@@ -12,6 +12,13 @@ The research investigates the use of machine-learning classification methods to 
 
 - `Thesis_University_Format.pdf` — complete thesis document
 - `DS-Master-Thesis_28-May-2024.pptx` — thesis presentation
+- `notebooks/thesis_obesity_work.ipynb` — extracted Jupyter Notebook with 267 Python code cells
+- `src/thesis_obesity_work.py` — the same notebook code in a Python script format
+- `notebooks/thesis_obesity_work_export.html` — original Jupyter HTML export from the thesis Code page
+
+## Running the code
+
+The notebook uses two Excel datasets from the World Bank and malnutrition data. The original notebook referenced local Windows paths, so the dataset files must be downloaded separately and the paths in the loading cells updated before running the analysis. The datasets are not included in this repository.
 
 ## Tools and methods
 
