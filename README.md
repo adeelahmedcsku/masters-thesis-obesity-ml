@@ -15,6 +15,7 @@ The research investigates the use of machine-learning classification methods to 
 - `notebooks/thesis_obesity_work.ipynb` — extracted Jupyter Notebook with 267 Python code cells
 - `src/thesis_obesity_work.py` — the same notebook code in a Python script format
 - `notebooks/thesis_obesity_work_export.html` — original Jupyter HTML export from the thesis Code page
+- `data/selected-work/` — thesis datasets, ZIP archives, and research notes
 
 ## Running the code
 

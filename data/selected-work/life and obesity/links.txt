@@ -1,0 +1,7 @@
+https://data.oecd.org/healthstat/life-expectancy-at-birth.htm
+https://data.oecd.org/healthrisk/overweight-or-obese-population.htm
+https://ourworldindata.org/obesity
+https://github.com/kiranshahi/Life-expectancy-prediction
+https://apps.who.int/gho/data/node.main.A900A?lang=en
+https://www.kaggle.com/code/sakhershteyat/obesity-cleaned
+https://www.kaggle.com/datasets/amanarora/obesity-among-adults-by-country-19752016

@@ -1,0 +1,1 @@
+https://www.kaggle.com/datasets/amanarora/obesity-among-adults-by-country-19752016/data?select=obesity-cleaned.csv
